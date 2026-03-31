@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanjeev Yadav | Portfolio</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">SY.</div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-controls">
+            <button id="theme-btn" aria-label="Toggle Dark/Light Mode"><i class="fas fa-moon"></i></button>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h3 class="fade-up">Hello, It's Me</h3>
+            <h1 class="fade-up">Sanjeev Yadav</h1>
+            <h3 class="fade-up">And I'm a <span class="typing-text"></span><span class="cursor">|</span></h3>
+            <p class="fade-up">2nd Year B.Tech Student at Government Engineering College <br> Specializing in Electronics and Communication Engineering</p>
+            <div class="social-icons fade-up">
+                <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            </div>
+            <a href="#" class="btn fade-up" download>Download CV</a>
+        </div>
+        <div class="hero-img fade-in">
+            <!-- Profile Vector Representation -->
+            <div class="img-box">
+                <i class="fas fa-user-astronaut"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2 class="section-title reveal">About <span>Me</span></h2>
+        <div class="about-content reveal">
+            <div class="about-text">
+                <h3>Electronics & Communication Engineering Student</h3>
+                <p>Hello! I am Sanjeev Yadav, currently pursuing my B.Tech in Electronics and Communication Engineering (ECE) at Government Engineering College. I have a profound passion for technology, exploring the intersection of hardware innovations and dynamic software solutions.</p>
+                <p>As a second-year student, my journey is driven by curiosity and an eagerness to learn. I enjoy delving into core electronics concepts while simultaneously mastering modern web technologies, aiming to become an all-round technical professional who bridges the gap between hardware electronics and software engineering.</p>
+                <a href="#contact" class="btn">Let's Connect</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <h2 class="section-title reveal">My <span>Skills</span></h2>
+        <div class="skills-grid reveal">
+            <div class="skill-card">
+                <i class="fab fa-html5"></i>
+                <h3>HTML5</h3>
+                <p>Semantic HTML & Accessibility</p>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-css3-alt"></i>
+                <h3>CSS3</h3>
+                <p>Flexbox, Grid & Animations</p>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-js"></i>
+                <h3>JavaScript</h3>
+                <p>ES6+, DOM Manipulation</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-code"></i>
+                <h3>C++</h3>
+                <p>Data Structures & Algorithms</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-microchip"></i>
+                <h3>Core ECE</h3>
+                <p>Digital Electronics, Circuits</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-terminal"></i>
+                <h3>C Program</h3>
+                <p>Logic & Problem Solving</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title reveal">Contact <span>Me</span></h2>
+        <div class="contact-container reveal">
+            <div class="contact-info">
+                <div class="contact-box">
+                    <i class="fas fa-envelope"></i>
+                    <h4>Email</h4>
+                    <p>sanjeevyadavsap05@gmail.com</p>
+                </div>
+                <div class="contact-box">
+                    <i class="fas fa-phone"></i>
+                    <h4>Phone</h4>
+                    <p>+91 74795 39546</p>
+                </div>
+                <div class="contact-box">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h4>Location</h4>
+                    <p>Government Engineering College Campus</p>
+                </div>
+            </div>
+            <form class="contact-form" onsubmit="event.preventDefault(); const name=this.querySelector('input[placeholder=\'Full Name\']').value; const msg=this.querySelector('textarea').value; window.open(`https://wa.me/917479539546?text=${encodeURIComponent('Hi, I am ' + name + '.\n' + msg)}`, '_blank');">
+                <div class="input-group">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <div class="input-group">
+                    <input type="number" placeholder="Mobile Number" required>
+                    <input type="text" placeholder="Email Subject" required>
+                </div>
+                <textarea cols="30" rows="10" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn"><i class="fab fa-whatsapp"></i> Send via WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Sanjeev Yadav - ECE Engineer. All Rights Reserved.</p>
+        <a href="#home" class="scroll-top"><i class="fas fa-arrow-up"></i></a>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
